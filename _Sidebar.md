@@ -26,11 +26,11 @@
 - [Nmap Cheat Sheet](https://github.com/AstralOfficially/brainbin/wiki/NMAP-Cheat-Sheet)
 - [Wireshark Cheat Sheet](https://github.com/AstralOfficially/brainbin/wiki/WIRESHARK-CHEAT-SHEET)
 - [Linux Commands](https://github.com/AstralOfficially/brainbin/wiki/LINUX-COMMANDS-CHEAT-SHEET)
-- Windows Security Tools
-- Packet Analysis Basics
-- Log Analysis Basics
-- PowerShell for Security
-- Bash for Security
+- [Windows Security Tools](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-SECURITY-TOOLS-CHEAT-SHEET)
+- [Packet Analysis Basics]()
+- [Log Analysis Basics]()
+- [PowerShell for Security]()
+- [Bash for Security]()
 
 ## 🧩 Hands-On Labs
 - Network Scanning Labs
