@@ -2,7 +2,8 @@
 
 ---
 
-## **1. Basic Scans**
+## **Check for Open System**
+**1. Something as simple as ping can provide this. This gives you a list of what's actually alive on your network subnet.
 
 **Normally, if we would like to know if a host is up, we need to ping a specific IP address, but since we would like to ping an entire network**
 **For example, home network 10.7.1.0/24 has 254 possible hosts**
@@ -24,7 +25,8 @@ nmap -Pn <target>
 
 ---
 
-## **2. Port Scanning**
+## **Port Scanning**
+**2. Check for Open Ports. Once you know which IP addresses are active, find what ports they're listening on**
 ```
 nmap -p 80 <target>               
 nmap -p 1-1000 <target>           
@@ -38,7 +40,8 @@ nmap -F <target>
 
 ---
 
-## **3. Scan Types**
+## **Scan Types**
+**3. Scan beyond IDS. Sometimes your scanning efforts need to be altered to avoid those pesky intrusion detection systems**
 ```
 nmap -sS <target>                 
 nmap -sT <target>                 
@@ -58,7 +61,8 @@ nmap -sX <target>
 
 ---
 
-## **4. Service & Version Detection**
+## **Service & Version Detection**
+**4. Perform banner grabbing. Banner grabbing and OS fingerprinting will tell you what operating system is on the machines and which services they are running**
 ```
 nmap -sV <target>                 
 nmap -sV --version-intensity 9    
@@ -68,7 +72,7 @@ nmap -sV --version-intensity 9
 
 ---
 
-## **5. OS Detection**
+## **OS Detection**
 ```
 nmap -O <target>                  
 nmap -A <target>                  
