@@ -43,6 +43,7 @@ Replace one symbol with another.
 <h2><strong>2. Types of Cryptography</strong></h2>
 <h3>✅ <strong>Symmetric Encryption</strong></h3>
 <p>Symmetric encryption, also known as symmetric cryptography, uses the same key to encrypt and decrypt the data, as shown in the figure below. Keeping the key secret is a must; it is also called private key cryptography. Furthermore, communicating the key to the intended parties can be challenging as it requires a secure communication channel. Maintaining the secrecy of the key can be a significant challenge, especially if there are many recipients. The problem becomes more severe in the presence of a powerful adversary; consider the threat of industrial espionage, for instance.</p>
+<p>Consider the simple case where you created a password-protected document to share it with your colleague. You can easily email the encrypted document to your colleague, but most likely, you cannot email them the password. The reason is that anyone with access to their mailbox would access both the password-protected document and its password. Therefore, you need to think of a different way, i.e., channel, to share the password. Unless you think of a secure, accessible channel, one solution would be to meet in person and communicate the password to them.</p>
 <ul>
 <li>Same key for encryption &amp; decryption</li>
 <li>Fast, ideal for bulk data</li>
@@ -51,7 +52,11 @@ Replace one symbol with another.
 <p><strong>Common Algorithms</strong></p>
 <ul>
 <li>AES (128/192/256)</li>
+<p>was adopted as a standard in 2001. Its key size can be 128, 192, or 256 bits.</p>
+<li>DES</li>
+<p>was adopted as a standard in 1977 and uses a 56-bit key. With the advancement in computing power, in 1999, a DES key was successfully broken in less than 24 hours, motivating the shift to 3DES.</p>
 <li>3DES</li>
+<p> is DES applied three times; consequently, the key size is 168 bits, though the effective security is 112 bits. 3DES was more of an ad-hoc solution when DES was no longer considered secure. 3DES was deprecated in 2019 and should be replaced by AES; however, it may still be found in some legacy systems.</p>
 <li>Blowfish / Twofish</li>
 <li>RC4 <em>(deprecated)</em></li>
 </ul>
