@@ -11,15 +11,16 @@
 ```
 nmap -sP 10.7.1.0/24
 ```
+**Default scan**  
+**Host discovery only**  
+**Skip ping; treat host as up**
+
 
 ```
 nmap <target>                     
 nmap -sn <target>                 
 nmap -Pn <target>                 
 ```
-**Default scan**  
-**Host discovery only**  
-**Skip ping; treat host as up**
 
 ---
 
