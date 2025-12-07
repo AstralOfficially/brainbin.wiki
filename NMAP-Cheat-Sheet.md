@@ -112,6 +112,22 @@ nmap -sX <target>
 **FIN scan**  
 **Xmas scan**
 
+
+**Linux code: using -D for decoy IP 10.7.1.80**
+```
+nmap -sS -D 10.7.1.80 10.7.1.226
+```
+* So it's nmap , stealthy, -D decoy IP 10.7.1.80 , target IP 10.7.1.226. 
+* In this case, I am changing the source IP to cover my tracks
+
+**We can do this as well by using NSE(NMAP Scripting Engine)**
+* https://nmap.org/nsedoc/categories/vuln.html or use a code
+
+**Linux code: Using all scripts in that category**
+```
+sudo nmap --script vuln 10.7.1.226
+```
+
 ---
 
 ## **Service & Version Detection**
