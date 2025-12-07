@@ -46,13 +46,12 @@ sudo nmap -sT -p 80,443 10.7.1.0/24
 
 **Stealthy Linux Code: with specific network 10.7.1.0/24**
 
-
 ```
 sudo nmap -sS -p 80,443 10.7.1.0/24
 ```
 
-**-sS (TCP Connect [Half open scan])**
-**TCP uses a 3-way handshake(SYN->SYN-ACK->Drop and not continuing)**
+* -sS (TCP Connect [Half open scan])
+* TCP uses a 3-way handshake(SYN->SYN-ACK->Drop and not continuing)
 
 **In this example, I am going to specify the port; otherwise, it will scan the first 1000 common ports**
 **We will run Wireshark concurrently with the nmap code to see the TCP handshake filtered by the specific IP that I used.**
@@ -61,13 +60,13 @@ sudo nmap -sS -p 80,443 10.7.1.0/24
 ```
 sudo nmap -sT 10.7.1.226
 ```
-**last result for -sT [RST, ACK] ending a conversation on a TCP**
+* last result for -sT [RST, ACK] ending a conversation on a TCP
 
 **Linux Code:**
 ```
 sudo nmap -sS 10.7.1.226
 ```
-**last result for -sS [RST] ending a conversation on a TCP**
+* last result for -sS [RST] ending a conversation on a TCP
 
 
 **Specific port**  
