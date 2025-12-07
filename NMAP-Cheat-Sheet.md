@@ -3,7 +3,7 @@
 ---
 
 ## **Check for Open System**
-**1. Something as simple as ping can provide this. This gives you a list of what's actually alive on your network subnet.
+**1. Something as simple as ping can provide this. This gives you a list of what's actually alive on your network subnet.**
 
 **Normally, if we would like to know if a host is up, we need to ping a specific IP address, but since we would like to ping an entire network**
 **For example, home network 10.7.1.0/24 has 254 possible hosts**
@@ -73,6 +73,7 @@ nmap -sV --version-intensity 9
 ---
 
 ## **OS Detection**
+**5. Scan for vulnerabilities. Perform a more focused look at the vulnerabilities these machines haven't been patched for yet**
 ```
 nmap -O <target>                  
 nmap -A <target>                  
@@ -82,7 +83,8 @@ nmap -A <target>
 
 ---
 
-## **6. Nmap Scripting Engine (NSE)**
+## **Nmap Scripting Engine (NSE)**
+**6. Draw Network Diagrams. A good network will display all the logical and physical pathways to targets you might like**
 ```
 nmap --script <script> <target>   
 nmap --script vuln <target>       
@@ -96,7 +98,8 @@ nmap --script discovery <target>
 
 ---
 
-## **7. Timing Templates**
+## **Timing Templates**
+7. Prepare Proxies. This obscures your efforts to keep you hidden.
 ```
 nmap -T0 <target>                 
 nmap -T1 <target>                 
