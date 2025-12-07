@@ -2,7 +2,7 @@
 <p>A foundational overview of cryptographic concepts used in cybersecurity, networking, and secure communications.</p>
 <hr />
 
-<p>Terms</p>
+<h1>Terms</h1>
 <ul>
 <li>Plaintext is the original, readable message or data before it’s encrypted. It can be a document, an image, a multimedia file, or any other binary data.</li>
 <li>Ciphertext is the scrambled, unreadable version of the message after encryption. Ideally, we cannot get any information about the original plaintext except its approximate size.</li>
