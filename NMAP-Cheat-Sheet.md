@@ -2,7 +2,7 @@
 
 ---
 
-## **Check for Open System**
+## **Check for Live System**
 **1. Something as simple as ping can provide this. This gives you a list of what's actually alive on your network subnet.**
 
 **Normally, if we would like to know if a host is up, we need to ping a specific IP address, but since we would like to ping an entire network**
