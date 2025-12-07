@@ -24,7 +24,7 @@
 
 ## 🛠 Tools & Cheat Sheets
 - [Nmap Cheat Sheet](https://github.com/AstralOfficially/brainbin/wiki/NMAP-Cheat-Sheet)
-- Wireshark Cheat Sheet
+- [Wireshark Cheat Sheet](https://github.com/AstralOfficially/brainbin/wiki/WIRESHARK-CHEAT-SHEET)
 - Linux Commands
 - Windows Security Tools
 - Packet Analysis Basics
