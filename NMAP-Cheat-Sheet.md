@@ -1,12 +1,18 @@
 ### *Network Mapper — Essential Commands for Security & Reconnaissance*
 
 ---
+**Linux Code: Installing NMAP**
+```
+sudo apt install nmap
+```
+
+---
 **Linux Code: for NMAP Manual**
 ```
 man nmap
 ```
 
-**Or Nmap documentation available online at nmap.org/docs.html**
+**or Nmap documentation available online at nmap.org/docs.html**
 
 ## **Check for Live System**
 **1. Something as simple as ping can provide this. This gives you a list of what's actually alive on your network subnet.**
