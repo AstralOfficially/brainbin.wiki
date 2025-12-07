@@ -13,6 +13,24 @@
 </ul>
 <hr />
 
+<h2>Types of Ciphers</h2>
+<p>Cryptographic ciphers fall into several major categories based on how they transform data
+</p>
+<ul>
+<h3>Substitution Ciphers
+Replace one symbol with another.
+</h3>
+<li>Caesar Cipher — shift letters by a fixed amoun
+</li>
+<li>ROT13 — special case of Caesar
+</li>
+<li>Monoalphabetic Cipher — one fixed substitution alphabe
+</li>
+<li>Vigenère Cipher — uses a repeating key to shift letters
+</li>
+</ul>
+<hr />
+
 <h2><strong>1. What Cryptography Protects</strong></h2>
 <p>Cryptography supports the four core security goals:</p>
 <ul>
@@ -24,6 +42,7 @@
 <hr />
 <h2><strong>2. Types of Cryptography</strong></h2>
 <h3>✅ <strong>Symmetric Encryption</strong></h3>
+<p>Symmetric encryption, also known as symmetric cryptography, uses the same key to encrypt and decrypt the data, as shown in the figure below. Keeping the key secret is a must; it is also called private key cryptography. Furthermore, communicating the key to the intended parties can be challenging as it requires a secure communication channel. Maintaining the secrecy of the key can be a significant challenge, especially if there are many recipients. The problem becomes more severe in the presence of a powerful adversary; consider the threat of industrial espionage, for instance.</p>
 <ul>
 <li>Same key for encryption &amp; decryption</li>
 <li>Fast, ideal for bulk data</li>
