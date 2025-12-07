@@ -1,4 +1,3 @@
-# **WIRESHARK CHEAT SHEET**
 ### *Essential Filters, Flags, and Tools for Network Analysis*
 
 ---
