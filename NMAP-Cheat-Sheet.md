@@ -10,7 +10,7 @@
 **Use nmap to ping all possible hosts using**
 
 ```
-nmap -sP 10.7.1.0/24 10.7.1.0/24
+nmap -sP 10.7.1.0/24
 ```
 **Default scan**  
 **Host discovery only**  
@@ -31,8 +31,28 @@ nmap -Pn <target>
 
 **Linux Code: with specific network 10.7.1.0/24**
 ```
-sudo nmap -sT -p 80,443
+sudo nmap -sT -p 80,443 10.7.1.0/24
 ```
+**STATE: CLOSED - NOT AVAILABLE**
+**STATE: OPEN - Maybe it's the web server**
+**-sT (TCP Connect [Full open scan])**
+**TCP uses a 3-way handshake(SYN->SYN-ACK->ACK)**
+**IDS(Intrusion Detection System) on Firewalls might catch on to this
+
+**Stealthy Linux Code: with specific network 10.7.1.0/24**
+```
+sudo nmap -sS -p 80,443 10.7.1.0/24
+```
+**-sS (TCP Connect [Half open scan])**
+**TCP uses a 3-way handshake(SYN->SYN-ACK->Drop and not continuing)**
+
+**In this example, I am going to specify the port; otherwise, it will scan the first 1000 common ports**
+**We will run Wireshark concurrently with the nmap code to see the TCP handshake filtered by the specific IP that I used.
+**Linux Code:**
+```
+sudo nmap -sT 10.7.1.226
+```
+**[RST] ending a conversation on a TCP**
 
 **Specific port**  
 **Port range**  
