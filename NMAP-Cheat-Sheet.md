@@ -37,7 +37,9 @@ nmap -Pn <target>
 ```
 sudo nmap -sT -p 80,443 10.7.1.0/24
 ```
+
 **STATE: CLOSED - NOT AVAILABLE**
+
 **STATE: OPEN - Maybe it's the web server**
 **-sT (TCP Connect [Full open scan])**
 **TCP uses a 3-way handshake(SYN->SYN-ACK->ACK)**
