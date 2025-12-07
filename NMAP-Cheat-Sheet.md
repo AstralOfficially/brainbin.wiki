@@ -31,7 +31,7 @@ nmap -Pn <target>
 
 ## **Port Scanning**
 **2. Check for Open Ports. Once you know which IP addresses are active, find what ports they're listening on**
-**For example, I wanna hack websites in particular, so that I will be looking for ports 80/443; these ports are typically open when they are running a website
+**For example, I wanna hack websites in particular, so that I will be looking for ports 80/443; these ports are typically open when they are running a website**
 
 **Linux Code: with specific network 10.7.1.0/24**
 ```
@@ -41,7 +41,7 @@ sudo nmap -sT -p 80,443 10.7.1.0/24
 **STATE: OPEN - Maybe it's the web server**
 **-sT (TCP Connect [Full open scan])**
 **TCP uses a 3-way handshake(SYN->SYN-ACK->ACK)**
-**IDS(Intrusion Detection System) on Firewalls might catch on to this
+**IDS(Intrusion Detection System) on Firewalls might catch on to this**
 
 **Stealthy Linux Code: with specific network 10.7.1.0/24**
 
@@ -53,7 +53,7 @@ sudo nmap -sS -p 80,443 10.7.1.0/24
 **TCP uses a 3-way handshake(SYN->SYN-ACK->Drop and not continuing)**
 
 **In this example, I am going to specify the port; otherwise, it will scan the first 1000 common ports**
-**We will run Wireshark concurrently with the nmap code to see the TCP handshake filtered by the specific IP that I used.
+**We will run Wireshark concurrently with the nmap code to see the TCP handshake filtered by the specific IP that I used.**
 
 **Linux Code:**
 ```
