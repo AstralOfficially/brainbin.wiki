@@ -40,31 +40,35 @@ sudo nmap -sT -p 80,443 10.7.1.0/24
 **IDS(Intrusion Detection System) on Firewalls might catch on to this
 
 **Stealthy Linux Code: with specific network 10.7.1.0/24**
+
 ```
 sudo nmap -sS -p 80,443 10.7.1.0/24
 ```
+
 **-sS (TCP Connect [Half open scan])**
 **TCP uses a 3-way handshake(SYN->SYN-ACK->Drop and not continuing)**
 
 **In this example, I am going to specify the port; otherwise, it will scan the first 1000 common ports**
 **We will run Wireshark concurrently with the nmap code to see the TCP handshake filtered by the specific IP that I used.
 **Linux Code:**
+
 ```
 sudo nmap -sT 10.7.1.226
 ```
+
 **[RST] ending a conversation on a TCP**
 
 **Specific port**  
 **Port range**  
 **All 65535 ports**  
 **Fast scan (top 100 ports)**
+
 ```
 nmap -p 80 <target>               
 nmap -p 1-1000 <target>           
 nmap -p- <target>                 
 nmap -F <target>                  
 ```
-
 
 ---
 
