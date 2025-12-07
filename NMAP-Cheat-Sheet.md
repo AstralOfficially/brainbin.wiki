@@ -3,6 +3,14 @@
 ---
 
 ## **1. Basic Scans**
+**Normally, if we would like to know if a host is up, we need to ping a specific IP address, but since we would like to ping an entire network **
+**For example, home network 10.7.1.0/24 has 254 possible hosts **
+**Use nmap to ping all possible hosts using**
+
+```
+nmap -sP 10.7.1.0/24
+```
+
 ```
 nmap <target>                     
 nmap -sn <target>                 
