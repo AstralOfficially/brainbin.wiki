@@ -5,10 +5,7 @@ BrainBin is organized to make information easy to find, reuse, and build upon. E
 ## Navigation
 Use the sidebar to jump between categories:
 - Technical tools
-- Security+ learning
-- Client workflows
-- Product development
-- Court administration
+- CyberSecurity learning
 - Sandbox
 
 ## Page Types
