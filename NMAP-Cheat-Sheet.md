@@ -1,4 +1,3 @@
-# **NMAP CHEAT SHEET**
 ### *Network Mapper — Essential Commands for Security & Reconnaissance*
 
 ---
