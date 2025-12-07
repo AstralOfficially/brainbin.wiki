@@ -10,7 +10,7 @@
 **Use nmap to ping all possible hosts using**
 
 ```
-nmap -sP 10.7.1.0/24
+nmap -sP 10.7.1.0/24 10.7.1.0/24
 ```
 **Default scan**  
 **Host discovery only**  
