@@ -99,7 +99,7 @@ nmap --script discovery <target>
 ---
 
 ## **Timing Templates**
-7. Prepare Proxies. This obscures your efforts to keep you hidden.
+**7. Prepare Proxies. This obscures your efforts to keep you hidden.**
 ```
 nmap -T0 <target>                 
 nmap -T1 <target>                 
