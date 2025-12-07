@@ -9,17 +9,17 @@ sudo nmap -sS 10.7.1.226
 ## **Check for Live System**
 **1. Something as simple as ping can provide this. This gives you a list of what's actually alive on your network subnet.**
 
-**Normally, if we would like to know if a host is up, we need to ping a specific IP address, but since we would like to ping an entire network**
-**For example, home network 10.7.1.0/24 has 254 possible hosts**
-**Use nmap to ping all possible hosts using**
+* Normally, if we would like to know if a host is up, we need to ping a specific IP address, but since we would like to ping an entire network
+* For example, home network 10.7.1.0/24 has 254 possible hosts
+* Use nmap to ping all possible hosts using
 
 ```
 nmap -sP 10.7.1.0/24
 ```
+
 **Default scan**  
 **Host discovery only**  
 **Skip ping; treat host as up**
-
 
 ```
 nmap <target>                     
@@ -45,6 +45,7 @@ sudo nmap -sT -p 80,443 10.7.1.0/24
 * IDS(Intrusion Detection System) on Firewalls might catch on to this
 
 **Stealthy Linux Code: with specific network 10.7.1.0/24**
+
 
 ```
 sudo nmap -sS -p 80,443 10.7.1.0/24
