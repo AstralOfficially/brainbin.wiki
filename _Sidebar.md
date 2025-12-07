@@ -6,13 +6,18 @@
 - How to Use This Wiki
 - Cybersecurity Learning Roadmap
 
-## 🔐 Security Foundations
+## 🔐 Security Foundations and Basics
 - Security Concepts
 - CIA Triad & Risk
 - Authentication & Access Control
-- Cryptography Basics
+- [Cryptography Basics](https://github.com/AstralOfficially/brainbin/wiki/Cryptography-Basics)
 - Network Security Fundamentals
 - Secure Protocols
+- [Windows Security Tools](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-SECURITY-TOOLS-CHEAT-SHEET)
+- [Windows Packet Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-PACKET-ANALYSIS-CHEAT-SHEET)
+- [Windows Log Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-LOG-ANALYSIS-CHEAT-SHEET)
+- [Linux Packet Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-PACKET-ANALYSIS-BASICS)
+- [Linux Log Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-LOG-ANALYSIS-CHEAT-SHEET)
 
 ## 🧠 Certifications
 - Security+ (SY0-701)
@@ -28,12 +33,6 @@
 - [Nmap Cheat Sheet](https://github.com/AstralOfficially/brainbin/wiki/NMAP-Cheat-Sheet)
 - [Wireshark Cheat Sheet](https://github.com/AstralOfficially/brainbin/wiki/WIRESHARK-CHEAT-SHEET)
 - [Linux Commands](https://github.com/AstralOfficially/brainbin/wiki/LINUX-COMMANDS-CHEAT-SHEET)
-- [Windows Security Tools](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-SECURITY-TOOLS-CHEAT-SHEET)
-- [Windows Packet Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-PACKET-ANALYSIS-CHEAT-SHEET)
-- [Windows Log Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-LOG-ANALYSIS-CHEAT-SHEET)
-- [Linux Packet Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-PACKET-ANALYSIS-BASICS)
-- [Linux Log Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-LOG-ANALYSIS-CHEAT-SHEET)
-
 
 ## 🧩 Hands-On Labs
 - Network Scanning Labs
