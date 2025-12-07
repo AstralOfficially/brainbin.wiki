@@ -23,7 +23,7 @@
 - Exam Strategies
 
 ## 🛠 Tools & Cheat Sheets
-- Nmap Cheat Sheet
+- [Nmap Cheat Sheet](https://github.com/AstralOfficially/brainbin/wiki/NMAP-Cheat-Sheet)
 - Wireshark Cheat Sheet
 - Linux Commands
 - Windows Security Tools
