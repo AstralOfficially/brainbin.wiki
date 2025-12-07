@@ -12,8 +12,9 @@
 - Authentication & Access Control
 - Cryptography Basics
 - Network Security Fundamentals
+- Secure Protocols
 
-## 🧠 CompTIA Certifications
+## 🧠 Certifications
 - Security+ (SY0-701)
 - Network+
 - CySA+
@@ -28,6 +29,8 @@
 - Windows Security Tools
 - Packet Analysis Basics
 - Log Analysis Basics
+- PowerShell for Security
+- Bash for Security
 
 ## 🧩 Hands-On Labs
 - Network Scanning Labs
@@ -35,19 +38,22 @@
 - Log Analysis Labs
 - Threat Hunting Labs
 - Vulnerability Scanning Labs
+- Incident Response Labs
 
 ## 🧬 Threats & Defense
 - Malware Types
 - Attack Techniques
 - Social Engineering
 - Defense Strategies
-- Incident Response
+- Security Controls
+- Incident Response Frameworks
 
 ## ☁️ Cloud & Modern Security
 - Cloud Security Basics
 - IAM Concepts
-- Zero Trust
-- Secure Architecture
+- Zero Trust Architecture
+- Secure Network Design
+- Application Security Basics
 
 ## 🧪 Sandbox
 - Draft Notes
