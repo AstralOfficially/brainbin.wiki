@@ -3,8 +3,10 @@
 ---
 **Linux Code: for NMAP Manual**
 ```
-sudo nmap -sS 10.7.1.226
+man nmap
 ```
+
+**Or Nmap documentation available online at nmap.org/docs.html**
 
 ## **Check for Live System**
 **1. Something as simple as ping can provide this. This gives you a list of what's actually alive on your network subnet.**
