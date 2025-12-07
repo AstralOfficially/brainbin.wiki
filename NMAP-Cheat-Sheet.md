@@ -1,6 +1,10 @@
 ### *Network Mapper — Essential Commands for Security & Reconnaissance*
 
 ---
+**Linux Code: for NMAP Manual**
+```
+sudo nmap -sS 10.7.1.226
+```
 
 ## **Check for Live System**
 **1. Something as simple as ping can provide this. This gives you a list of what's actually alive on your network subnet.**
@@ -50,13 +54,19 @@ sudo nmap -sS -p 80,443 10.7.1.0/24
 
 **In this example, I am going to specify the port; otherwise, it will scan the first 1000 common ports**
 **We will run Wireshark concurrently with the nmap code to see the TCP handshake filtered by the specific IP that I used.
-**Linux Code:**
 
+**Linux Code:**
 ```
 sudo nmap -sT 10.7.1.226
 ```
+**last result for -sT [RST, ACK] ending a conversation on a TCP**
 
-**[RST] ending a conversation on a TCP**
+**Linux Code:**
+```
+sudo nmap -sS 10.7.1.226
+```
+**last result for -sS [RST] ending a conversation on a TCP**
+
 
 **Specific port**  
 **Port range**  
