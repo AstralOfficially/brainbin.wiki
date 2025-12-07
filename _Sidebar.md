@@ -23,14 +23,17 @@
 - Exam Strategies
 
 ## 🛠 Tools & Cheat Sheets
+- [PowerShell Commands](https://github.com/AstralOfficially/brainbin/wiki/POWERSHELL-COMMANDS-CHEAT-SHEET)
+- [Bash Commands](https://github.com/AstralOfficially/brainbin/wiki/BASH-COMMANDS-CHEAT-SHEET)
 - [Nmap Cheat Sheet](https://github.com/AstralOfficially/brainbin/wiki/NMAP-Cheat-Sheet)
 - [Wireshark Cheat Sheet](https://github.com/AstralOfficially/brainbin/wiki/WIRESHARK-CHEAT-SHEET)
 - [Linux Commands](https://github.com/AstralOfficially/brainbin/wiki/LINUX-COMMANDS-CHEAT-SHEET)
 - [Windows Security Tools](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-SECURITY-TOOLS-CHEAT-SHEET)
-- [Packet Analysis Basics]()
-- [Log Analysis Basics]()
-- [PowerShell for Security]()
-- [Bash for Security]()
+- [Windows Packet Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-PACKET-ANALYSIS-CHEAT-SHEET)
+- [Windows Log Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/WINDOWS-LOG-ANALYSIS-CHEAT-SHEET)
+- [Linux Packet Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-PACKET-ANALYSIS-BASICS)
+- [Linux Log Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-LOG-ANALYSIS-CHEAT-SHEET)
+
 
 ## 🧩 Hands-On Labs
 - Network Scanning Labs
