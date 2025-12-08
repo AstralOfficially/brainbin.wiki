@@ -35,6 +35,7 @@
 - [Linux Commands](https://github.com/AstralOfficially/brainbin/wiki/LINUX-COMMANDS-CHEAT-SHEET)
 
 ## 🧩 Hands-On Labs
+- [Breaking RSA](https://github.com/AstralOfficially/brainbin/wiki/BREAKING-RSA)
 - Network Scanning Labs
 - Packet Capture Labs
 - Log Analysis Labs
