@@ -61,4 +61,4 @@
 
 ## 🧪 Sandbox
 - Draft Notes
-- [Advent of Cyber Prep Track](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Advent-of-Cyber-Prep-Track)
+- [Advent of Cyber Prep Track](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Advent-of-Cyber-Prep-Track-2025)
