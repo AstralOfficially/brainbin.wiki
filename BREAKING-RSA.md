@@ -51,9 +51,9 @@ I suggest using the [pycryptodome](https://pypi.org/project/pycryptodome/) Pytho
 <p>Answer : 2</p>
 <li>What is the name of the hidden directory on the web server? (without leading '/')</li>
 <ul>
-<li>command: gobuster dir -w /usr/share/wordlists/dirb/common.txt --url MACHINE_IP</li>
 <li>Need to find the correct path to common.txt using another terminal window</li>
 <li> Ensure you're using a valid wordlist path to avoid such issues.</li>
+<li>command: gobuster dir -w /usr/share/wordlists/dirb/common.txt --url MACHINE_IP</li>
 <li>So now we have /development as a result</li>
 <p>Answer : development </p>
 </ul>
