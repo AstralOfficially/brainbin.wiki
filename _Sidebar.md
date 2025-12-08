@@ -60,6 +60,7 @@
 - Application Security Basics
 
 ## 🧪 Sandbox
-- [TRYHACKME - Advent of Cyber Prep Track 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Advent-of-Cyber-Prep-Track-2025)
+- [TRYHACKME | Advent of Cyber Prep Track 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Advent-of-Cyber-Prep-Track-2025)
 - [TRYHACKME | Linux CLI ‐ Shells Bells 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Linux-CLI-%E2%80%90-Shells-Bells-2025)
+- [TRYHACKME | Phishing - Merry-Clickmas 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Phishing-%E2%80%90-Merry-Clickmas-2025)
 - Draft Notes
