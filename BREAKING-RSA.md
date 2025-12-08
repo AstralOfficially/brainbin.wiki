@@ -52,7 +52,7 @@ I suggest using the [pycryptodome](https://pypi.org/project/pycryptodome/) Pytho
 <li>What is the name of the hidden directory on the web server? (without leading '/')</li>
 <ul>
 <li>Need to find the correct path to common.txt using another terminal window</li>
-<li> Ensure you're using a valid wordlist path to avoid such issues.</li>
+<li> Ensure you're using a valid wordlist path to avoid issues.</li>
 <li>command: gobuster dir -w /usr/share/wordlists/dirb/common.txt --url MACHINE_IP</li>
 <li>So now we have /development as a result</li>
 <p>Answer : development </p>
@@ -70,7 +70,7 @@ I suggest using the [pycryptodome](https://pypi.org/project/pycryptodome/) Pytho
 <p>from the folder where you save the file run command "rm -rf ssh_private_key.pem" to generate private key<p>
 <p>run command "python3 RSA_breaker.py"</p>
 <p>Enter room IP: MACHINE_IP</p>
-<p>It will give you all the answers<>
+<p>It will give you all the answers< /p>
 <hr />
 <li>What are the last 10 digits of n? (where 'n' is the modulus for the public-private key pair)</li>
 <p>
