@@ -106,3 +106,51 @@ CBC | Chained blocks | ✅ Yes
 CTR | Counter mode | ✅ Yes
 GCM | Counter + authentication | ✅ Best
 
+<hr />
+<h1>🔐 Hybrid Cryptography: Why We Combine Asymmetric and Symmetric Encryption</h1>
+<h2>🧩 Intuition Through Analogy</h2>
+<p>To understand why modern secure communication uses <em>both</em> asymmetric and symmetric cryptography, imagine the following scenario:</p>
+<p>You and a friend share a <strong>secret code</strong> for communicating. You also have a set of <strong>instructions</strong> explaining how to use that code. The challenge is simple but critical:</p>
+<p><strong>How do you send those instructions to your friend without anyone else being able to read them?</strong></p>
+<h3>✅ The Solution</h3>
+<p>Your friend sends you a <strong>lock</strong> that only <em>they</em> can open. You place the instructions inside an <strong>indestructible box</strong>, secure it with their lock, and send it back. Once your friend receives the box, they unlock it with their <strong>key</strong> and read the instructions. Now both of you can communicate privately using the secret code.</p>
+<p>This is the essence of hybrid cryptography.</p>
+<hr />
+<h2>🔄 Analogy → Cryptography Mapping</h2>
+
+Analogy Element | Cryptographic Concept
+-- | --
+Secret Code | Symmetric encryption cipher + symmetric key
+Lock | Public key
+Lock’s Key | Private key
+Indestructible Box | Secure transmission channel (e.g., TLS handshake)
+
+
+<h3>Why This Matters</h3>
+<ul>
+<li><strong>Asymmetric encryption</strong> is used <em>once</em> to safely exchange the symmetric key.</li>
+<li><strong>Symmetric encryption</strong> is then used for all ongoing communication because it is significantly faster and more efficient.</li>
+</ul>
+<p>This is exactly how secure protocols (like TLS) establish encrypted sessions on the internet.</p>
+<hr />
+<h2>🌍 Real‑World Considerations: Trust and Identity</h2>
+<p>In practice, there’s an additional challenge:</p>
+<p><strong>How do you know the lock actually came from your friend and not an attacker?</strong></p>
+<p>This is solved using:</p>
+<ul>
+<li><strong>Digital Signatures</strong> — proving authenticity</li>
+<li><strong>Certificates</strong> — proving identity through trusted authorities</li>
+<li><strong>Certificate Authorities (CAs)</strong> — entities that vouch for the legitimacy of public keys</li>
+</ul>
+<p>These mechanisms ensure that when you receive a public key, you can trust who it belongs to.</p>
+<hr />
+<h2>🧠 Key Takeaways</h2>
+<ul>
+<li>Hybrid cryptography combines the strengths of asymmetric and symmetric encryption.</li>
+<li>Asymmetric encryption secures the key exchange.</li>
+<li>Symmetric encryption secures the actual communication.</li>
+<li>Digital signatures and certificates ensure you’re talking to the right person.</li>
+</ul>
+<p>This layered approach is what makes modern secure communication both <strong>fast</strong> and <strong>trustworthy</strong>.</p>
+<hr />
+
