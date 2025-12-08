@@ -7,9 +7,9 @@ Objective:
 Find the hidden flag file using Windows commands.
 
 Steps:
-1. Use dir to list visible files.
-2. Try dir /a to reveal hidden ones.
-3. Use type hidden_flag.txt to read the flag.
+1. Use dir to list visible files. (cd mystery_data) (dir)
+2. Try dir /a to reveal hidden ones.(dir /a)
+3. Use type hidden_flag.txt to read the flag.(type hidden_flag.txt)
 
 Answer the questions below
 What's the flag?
