@@ -172,21 +172,33 @@ curl --data "%qur\(tq_` :D AH?65P" http://red.hopsec.thm/report
 <p>Answer: THM{learning-linux-cli}</p>
 
 <hr />
-<p><p>
-<p>Answer: </p>
+<p>Which command helped you filter the logs for failed logins?<p>
+<p>
+<img width="955" height="110" alt="image" src="https://github.com/user-attachments/assets/30f64b1c-8084-4149-b8d2-054d61b33a2e" />
+<p>
+<p>Answer: grep</p>
 
 <hr />
-<p><p>
-<p>Answer: </p>
+<p>Identify the flag inside the Eggstrike script<p>
+<p>
+<img width="593" height="232" alt="image" src="https://github.com/user-attachments/assets/31f0b492-e8d9-4ed5-a83e-ba314797d6aa" />
+<p>
+<p>Answer: THM{sir-carrotbane-attacks}
+</p>
 
+<hr />
+<p>Which command would you run to switch to the root user?<p>
+<p>
+<img width="448" height="117" alt="image" src="https://github.com/user-attachments/assets/b55ec02d-c7bb-4a9b-a9c9-7af12b704f62" />
+<p>
+<p>Answer: sudo su</p>
+<p>To exit type 'exit'<p>
+<p>To check user type 'whoami'<p>
 
-- Task 1 []()
-- Task 2 []()
-- Task 3 []()
-- Task 4 []()
-- Task 5 []()
-- Task 6 []()
-- Task 7 []()
-- Task 8 []()
-- Task 9 []()
-- Task 10 []()
+<hr />
+<p>Finally, what flag did Sir Carrotbane leave in the root bash history?<p>
+<p>
+<img width="603" height="362" alt="image" src="https://github.com/user-attachments/assets/50083570-9d51-4448-8bf7-0181f835046a" />
+</p>
+<p>Answer: THM{until-we-meet-again}</p>
+
