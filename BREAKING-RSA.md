@@ -53,7 +53,11 @@ I suggest using the [pycryptodome](https://pypi.org/project/pycryptodome/) Pytho
 <ul>
 <li>CODE: gobuster dir -w /usr/share/wordlists/dirb/common.txt --url MACHINE_IP</li>
 <li>Need to find the correct path to common.txt using another terminal window</li>
-<li>So now we have /developement as a result</li>
+<li>So now we have /development as a result</li>
+<p>Answer : 4096</p>
+</ul>
+<li>What is the length of the discovered RSA key? (in bits)</li>
+<ul>
 <li>take the MACHINE_IP/development and type it in your browser<li>
 <li>Download the id_rsa.pub and make sure you know the directory where you save it to</li>
 <li>Now open your terminal and type "ssh-keygen -l -f id_rsa.pub"</li>
