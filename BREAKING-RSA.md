@@ -49,9 +49,18 @@ I suggest using the [pycryptodome](https://pypi.org/project/pycryptodome/) Pytho
 <li>How many services are running on the box?</li>
 <p>CODE : nmap -sV -Pn -vvvv MACHINE_IP</p>
 <p>Answer : 2</p>
-<li></li>
-<p></p>
-<p></p>
+<li>What is the name of the hidden directory on the web server? (without leading '/')</li>
+<ul>
+<li>CODE: gobuster dir -w /usr/share/wordlists/dirb/common.txt --url MACHINE_IP</li>
+<li>Need to find the correct path to common.txt using another terminal window</li>
+<li>So now we have /developement as a result</li>
+<li>take the MACHINE_IP/development and type it in your browser<li>
+<li>Download the id_rsa.pub and make sure you know the directory where you save it to</li>
+<li>Now open your terminal and type "ssh-keygen -l -f id_rsa.pub"</li>
+<li><img width="1037" height="62" alt="image" src="https://github.com/user-attachments/assets/a35e1a14-e6c5-43b4-b563-9b7c3b3d9d44" /></li>
+</ul>
+<p>Answer : 4096</p>
+
 <li></li>
 <p></p>
 <p></p>
