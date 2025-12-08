@@ -14,7 +14,8 @@ Steps:
 1. Enter a password with at least 12 characters.
 2. Include uppercase, lowercase, numbers, and symbols.
 3. Ensure it isn’t in the breach database.
+<hr />
+Answer the questions below:
 
-Answer the questions below
 What's the flag?
 Answer : THM{StrongStart}
