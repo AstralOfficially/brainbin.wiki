@@ -63,6 +63,7 @@ Replace one symbol with another.
 </ul>
 <hr />
 <h3>✅ <strong>Asymmetric Encryption</strong></h3>
+<p>Unlike symmetric encryption, which uses the same key for encryption and decryption, asymmetric encryption uses a pair of keys, one to encrypt and the other to decrypt, as shown in the illustration below. To protect confidentiality, asymmetric encryption or asymmetric cryptography encrypts the data using the public key; hence, it is also called public key cryptography.</p>
 <ul>
 <li>Uses a <strong>public key</strong> + <strong>private key</strong></li>
 <li>Enables secure key exchange &amp; digital signatures</li>
