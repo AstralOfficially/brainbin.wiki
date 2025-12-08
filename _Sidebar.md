@@ -20,12 +20,13 @@
 - [Linux Log Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-LOG-ANALYSIS-CHEAT-SHEET)
 
 ## 🧠 Certifications
-- Security+ (SY0-701)
-- Network+
-- CySA+
-- Pentest+
-- Practice Questions
-- Exam Strategies
+- [Pre Security Certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-XJL0PWJYXH.pdf)
+- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/f48a901a-b0b2-4741-8d8e-ee5f0a2c5fa3/linked_in_profile)
+- [AWS Business Essentials -Certificate of Completion] (https://mycourse.app/Jrm12UCxgJVF8uf23)
+- [IT Support](https://www.coursera.org/account/accomplishments/specialization/F5XDRMONB72Y)
+- [System Administration and IT Infrastructure Services](https://www.coursera.org/account/accomplishments/verify/LXPUIM8TM3PC)
+- [Cisco Computer Hardware Basic](https://www.credly.com/badges/a240d205-6533-4edd-a61c-256c55718328/linked_in_profile)
+- [Technical Support Fundamentals](https://www.coursera.org/account/accomplishments/certificate/D4EZ3CZLHL6E)
 
 ## 🛠 Tools & Cheat Sheets
 - [PowerShell Commands](https://github.com/AstralOfficially/brainbin/wiki/POWERSHELL-COMMANDS-CHEAT-SHEET)
