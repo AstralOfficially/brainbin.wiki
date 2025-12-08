@@ -165,8 +165,11 @@ curl --data "%qur\(tq_` :D AH?65P" http://red.hopsec.thm/report
 <p>Answer: ls</p>
 
 <hr />
-<p><p>
-<p>Answer: </p>
+<p>Flag inside .guide.txt</p>
+<p>
+<img width="660" height="261" alt="image" src="https://github.com/user-attachments/assets/26e28bb8-9876-4b16-8990-f7879c17e576" />
+<p>
+<p>Answer: THM{learning-linux-cli}</p>
 
 <hr />
 <p><p>
