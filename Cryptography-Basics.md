@@ -51,6 +51,7 @@ Replace one symbol with another.
 </ul>
 <p><strong>Common Algorithms</strong></p>
 <ul>
+<p>Examples of symmetric encryption are DES (Data Encryption Standard), 3DES (Triple DES) and AES (Advanced Encryption Standard).</p>
 <li>AES (128/192/256)</li>
 <p>was adopted as a standard in 2001. Its key size can be 128, 192, or 256 bits.</p>
 <li>DES</li>
