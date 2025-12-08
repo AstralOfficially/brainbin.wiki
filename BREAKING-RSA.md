@@ -61,7 +61,7 @@ I suggest using the [pycryptodome](https://pypi.org/project/pycryptodome/) Pytho
 <li>take the MACHINE_IP/development and type it in your browser<li>
 <li>Download the id_rsa.pub and make sure you know the directory where you save it to</li>
 <li>Now open your terminal and type "ssh-keygen -l -f id_rsa.pub"</li>
-<li><img width="1037" height="62" alt="image" src="https://github.com/user-attachments/assets/a35e1a14-e6c5-43b4-b563-9b7c3b3d9d44" /></li>
+<li><img width="606" height="96" alt="image" src="https://github.com/user-attachments/assets/35c854f8-54cd-4099-81ac-7a2a0bfe0160" /></li>
 </ul>
 <p>Answer : 4096</p>
 
