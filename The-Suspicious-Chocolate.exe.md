@@ -15,7 +15,10 @@ Steps:
 <hr />
 Answer the questions below
 
-Choose Malicious to get the flag
-
 What's the flag? 
+
+<p><img width="916" height="817" alt="image" src="https://github.com/user-attachments/assets/7a78e081-2cd2-4805-9f1d-7979fcbf390b" /></p>
+<p>
+<img width="789" height="184" alt="image" src="https://github.com/user-attachments/assets/f0bdc366-c061-430c-8239-bef0fac30e65" />
+</p>
 Answer : THM{NotSoSweet}
