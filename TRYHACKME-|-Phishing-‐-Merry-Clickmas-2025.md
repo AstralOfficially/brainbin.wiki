@@ -186,10 +186,35 @@ GUIDE
 <img width="762" height="765" alt="image" src="https://github.com/user-attachments/assets/2a9565de-2df2-493e-8e2d-2665de73ade3" />
 </p>
 
+```
+We've made some important changes to the shipping schedule
+Please review the new schedule here: http://MACHINE_IP:8000
+Warmest Regards,
+Flying Deer
+END
+```
+<p>I was having a problem with 'OSError: [Errno 98] Address already in use'</p>
+The OSError: [Errno 98] Address already in use means that another process is currently using the network port your program is trying to bind to. This often happens in TryHackMe rooms if a previous attempt of a script or service didn't shut down properly, or if another service on the virtual machine is using the specified port. 
+<h2>How to Fix It</h2>
+<p>So, i needed to return to home directory</p>
+<p>
+<img width="814" height="685" alt="image" src="https://github.com/user-attachments/assets/a0c7c206-7f2b-448d-bf0d-a5fd872a3ed3" />
+</p>
+<p>
+<img width="890" height="498" alt="image" src="https://github.com/user-attachments/assets/d69b05b8-9e25-40ce-9480-59636be19508" />
+</p>
+
+
 Answer the questions below
 <hr />
 <p>What is the password used to access the TBFC portal?<p>
-<p><p>
-<p>Answer: </p>
+<p>Since you already have access to the system every time anyone logs in from the TBFC Staff Portal, you will capture their credentials<p>
+<p>Answer: <p>Answer: unranked-wisdom-anthem</p></p>
 
-
+<hr />
+<p>Browse to http://MACHINE_IP from within the AttackBox and try to access the mailbox of the factory user to see if the previously harvested admin password has been reused on the email portal. What is the total number of toys expected for delivery?<p>
+<p>copy the target IP address and paste it to VM's firefox, it will open Roundcube. Use the previously known password with username 'factory'<p>
+<p>
+<img width="946" height="617" alt="image" src="https://github.com/user-attachments/assets/93add6c5-071b-4212-be76-fcc071dae3e8" />
+</p>
+<p>Answer: 1984000</p>
