@@ -22,7 +22,7 @@
 ## 🧠 Certifications
 - [Pre Security Certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-XJL0PWJYXH.pdf)
 - [AWS Certified Cloud Practitioner](https://www.credly.com/badges/f48a901a-b0b2-4741-8d8e-ee5f0a2c5fa3/linked_in_profile)
-- [AWS Business Essentials -Certificate of Completion] (https://mycourse.app/Jrm12UCxgJVF8uf23)
+- [AWS Business Essentials -Certificate of Completion](https://mycourse.app/Jrm12UCxgJVF8uf23)
 - [IT Support](https://www.coursera.org/account/accomplishments/specialization/F5XDRMONB72Y)
 - [System Administration and IT Infrastructure Services](https://www.coursera.org/account/accomplishments/verify/LXPUIM8TM3PC)
 - [Cisco Computer Hardware Basic](https://www.credly.com/badges/a240d205-6533-4edd-a61c-256c55718328/linked_in_profile)
