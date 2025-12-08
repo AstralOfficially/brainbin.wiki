@@ -79,6 +79,10 @@ Replace one symbol with another.
 <li>Let’s say that the value they want to encrypt is x = 13, then Alice would calculate and send y = xe mod n = 13163 mod 31243 = 16341.</li>
 <li>Bob will decrypt the received value by calculating x = yd mod n = 16341379 mod 31243 = 13. This way, Bob recovers the value that Alice sent.</li>
 </ol>
+
+<p>The proof that the above algorithm works can be found in [modular arithmetic](https://www.britannica.com/science/modular-arithmetic) and is beyond the scope of this module. It is worth repeating that in this example, we picked a three-digit prime number, while in an actual application, p and q would be at least a 300-digit prime number each.</p>
+
+
 <ul>
 <li>Uses a <strong>public key</strong> + <strong>private key</strong></li>
 <li>Enables secure key exchange &amp; digital signatures</li>
@@ -86,6 +90,18 @@ Replace one symbol with another.
 <p><strong>Common Algorithms</strong></p>
 <ul>
 <li>RSA</li>
+<p>The math behind RSA comes up relatively often in CTFs, requiring you to calculate variables or break some encryption based on them. Many good articles online explain RSA, and they will give you almost all of the information you need to complete the challenges. One good example of an RSA CTF challenge is the [Breaking RSA](https://tryhackme.com/r/room/breakrsa) room.</p>
+<p>There are some excellent tools for defeating RSA challenges in CTFs. My favourite is [RsaCtfTool](https://github.com/Ganapati/RsaCtfTool), which has worked well for me. I’ve also had some success with [rsatool](https://github.com/ius/rsatool).</p>
+<p>You need to know the main variables for RSA in CTFs: p, q, m, n, e, d, and c. As per our numerical example:</p>
+<ol>
+<li>p and q are large prime numbers</li>
+<li>n is the product of p and q</li>
+<li>The public key is n and e</li>
+<li>The private key is n and d</li>
+<li>m is used to represent the original message, i.e., plaintext</li>
+<li>c represents the encrypted text, i.e., ciphertext</li>
+</ol>
+<p>Crypto CTF challenges often present you with a set of these values, and you need to break the encryption and decrypt a message to retrieve the flag.</p>
 <li>ECC</li>
 <li>Diffie‑Hellman</li>
 <li>ElGamal</li>
