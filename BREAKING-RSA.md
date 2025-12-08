@@ -54,7 +54,7 @@ I suggest using the [pycryptodome](https://pypi.org/project/pycryptodome/) Pytho
 <li>CODE: gobuster dir -w /usr/share/wordlists/dirb/common.txt --url MACHINE_IP</li>
 <li>Need to find the correct path to common.txt using another terminal window</li>
 <li>So now we have /development as a result</li>
-<p>Answer : 4096</p>
+<p>Answer : development </p>
 </ul>
 <li>What is the length of the discovered RSA key? (in bits)</li>
 <ul>
