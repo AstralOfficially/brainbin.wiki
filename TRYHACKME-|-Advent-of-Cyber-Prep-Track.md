@@ -2,9 +2,9 @@ In this year’s Advent of Cyber, something isn't quite right in Wareville. Can 
 
 Dive into the wonderful world of cybersecurity by engaging in festive beginner-friendly challenges every day in the lead-up to Christmas!
 
-- Task 1 []()
-- Task 2 []()
-- Task 3 []()
+- Task 1 [Password Pandemonium](https://github.com/AstralOfficially/brainbin/wiki/Password-Pandemonium)
+- Task 2 [The Suspicious Chocolate.exe](https://github.com/AstralOfficially/brainbin/wiki/The-Suspicious-Chocolate.exe)
+- Task 3 [Welcome to the AttackBox!](https://github.com/AstralOfficially/brainbin/wiki/Welcome-to-the-AttackBox!)
 - Task 4 []()
 - Task 5 []()
 - Task 6 []()
