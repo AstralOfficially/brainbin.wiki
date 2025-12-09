@@ -63,4 +63,5 @@
 - [TRYHACKME | Advent of Cyber Prep Track 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Advent-of-Cyber-Prep-Track-2025)
 - [TRYHACKME | Linux CLI ‐ Shells Bells 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Linux-CLI-%E2%80%90-Shells-Bells-2025)
 - [TRYHACKME | Phishing - Merry-Clickmas 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Phishing-%E2%80%90-Merry-Clickmas-2025)
+- [TRYHACKME | Splunk Basics - Did you SIEM? 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C--Splunk-Basics-%E2%80%90-Did-you-SIEM%3F-2025)
 - Draft Notes
