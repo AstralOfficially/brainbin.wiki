@@ -1,5 +1,7 @@
 ---
-Disclaimer: This material is intended for educational purposes only. The techniques demonstrated should not be used for any illegal activities. Always ensure you have permission before attempting any form of penetration testing or encryption breaking.
+My Online Notebook
+
+Disclaimer: This material is intended for educational purposes only(mine). The techniques demonstrated should not be used for any illegal activities. Always ensure you have permission before attempting any form of penetration testing or encryption breaking.
 
 **BrainBin — Cybersecurity Wiki**  
 Maintained by: [AstralOfficially](https://github.com/AstralOfficially)  
