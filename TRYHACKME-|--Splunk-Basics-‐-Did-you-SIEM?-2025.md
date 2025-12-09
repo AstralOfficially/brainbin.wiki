@@ -91,3 +91,111 @@ In real-world scenarios, we often encounter various IP addresses constantly atte
 <p>
 <img width="1700" height="285" alt="image" src="https://github.com/user-attachments/assets/4d1deeb8-9c75-429c-bbef-851eca7d0e14" />
 </p>
+The result confirms the top IP used by the Bandit Bunnies. In the search query, the - in the sort -count part will sort the result by count in reverse order, it's the same as using the reverse function. Let's pick this IP address and filter out to see what the footprints of the activities captured.
+
+<h2>Tracing the Attack Chain</h2>
+We will now focus on the selected attacker IP to trace their steps chronologically, confirming the use of multiple tools and payloads. Don’t forget to replace <REDACTED> with the IP we noted down previously.
+
+<h4>Reconnaissance (Footprinting)</h4>
+We will start searching for the initial probing of exposed configuration files using the query below:
+<p>Search query: sourcetype=web_traffic client_ip="<REDACTED>" AND path IN ("/.env", "/*phpinfo*", "/.git*") | table _time, path, user_agent, status</p>
+
+<p><img width="1707" height="681" alt="image" src="https://github.com/user-attachments/assets/de7208cc-8b45-43bf-863f-09bf597b338e" /></p>
+The result confirms the attacker used low-level tools (curl, wget) and was met with 404/403/401 status codes.
+
+<h4>Enumeration (Vulnerability Testing)</h4>
+<p>Search for common path traversal and open redirect vulnerabilities.</p>
+<p>Search query: sourcetype=web_traffic client_ip="<REDACTED>" AND path="*..*" OR path="*redirect*"</p>
+<p>
+<img width="1689" height="607" alt="image" src="https://github.com/user-attachments/assets/8dd731c6-bfe7-4f72-8eeb-65d5f1c5a520" />
+</p>
+<p>The output shows the resources the attacker is trying to access. Let's update the search query to get the count of the resources requested by the attacker. This search query is filtering on the paths that contain either ../../ or the term redirect in it, as shown below. This is done to look for footprints of path traversal attempts (../../). To, we need to update in the search query to escape the characters like ..\/..\/.</p>
+<p>Search query: sourcetype=web_traffic client_ip="<REDACTED>" AND path="*..\/..\/*" OR path="*redirect*" | stats count by path</p>
+<p>
+<img width="1277" height="282" alt="image" src="https://github.com/user-attachments/assets/48681fc8-eaef-4af3-8346-98f4fb5391a1" />
+</p>
+<p>Quite interesting results. Reveals attempts to read system files (../../*), showing the attacker moved beyond simple scanning to active vulnerability testing.</p>
+
+<h4>SQL Injection Attack</h4>
+<p>Find the automated attack tool and its payload by using the query below:</p>
+<p>Search query: sourcetype=web_traffic client_ip="<REDACTED>" AND user_agent IN ("*sqlmap*", "*Havij*") | table _time, path, status</p>
+<p>
+<img width="1717" height="728" alt="image" src="https://github.com/user-attachments/assets/733dd477-942c-44d8-bbdf-2b412e81e4ee" />
+</p>
+<p>Above results confirms the use of known SQL injection and specific attack strings like SLEEP(5). A 504 status code often confirms a successful time-based SQL injection attack.</p>
+
+<h2>Exfiltration Attempts</h2>
+<p>Search for attempts to download large, sensitive files (backups, logs). We can use the query below:</p>
+<p>Search query: sourcetype=web_traffic client_ip="<REDACTED>" AND path IN ("*backup.zip*", "*logs.tar.gz*") | table _time path, user_agent</p>
+<p>
+<img width="1271" height="655" alt="image" src="https://github.com/user-attachments/assets/34ac2597-c38d-4044-b32a-28072a980950" />
+</p>
+<p>The results indicate the attacker was exfiltrating large chunks of compressed log files using tools like curl, zgrab, and more. We can confirm the details about these connections in the firewall logs.</p>
+
+<h2>Ransomware Staging & RCE</h2>
+<p>Requests for sensitive archives like /logs.tar.gz and /config indicate the attacker is gathering data for double-extortion. In the logs, we identified some requests related to bunnylock and shell.php. Let's use the following query to see what those search queries are about.</p>
+<p>Search query: sourcetype=web_traffic client_ip="<REDACTED>" AND path IN ("*bunnylock.bin*", "*shell.php?cmd=*") | table _time, path, user_agent, status</p>
+<p>
+<img width="1274" height="511" alt="image" src="https://github.com/user-attachments/assets/4c19278f-bba0-4acf-b241-a228a3784258" />
+</p>
+<p>Above results clearly confirm a successful webshell. The attacker has gained full control over the web server and is also able to run commands. This type of attack is called Remote code Execution (RCE). The execution of /shell.php?cmd=./bunnylock.bin indicates a ransomware like program executed on the server. </p>
+
+<h2>Correlate Outbound C2 Communication</h2>
+<p>We pivot the search to the firewall_logs using the Compromised Server IP (10.10.1.5) as the source and the attacker IP as the destination.</p>
+<p>Search query: sourcetype=firewall_logs src_ip="10.10.1.5" AND dest_ip="<REDACTED>" AND action="ALLOWED" | table _time, action, protocol, src_ip, dest_ip, dest_port, reason</p>
+<p>
+<img width="1714" height="799" alt="image" src="https://github.com/user-attachments/assets/9865c6fd-1837-431c-becd-69c3681d12c0" />
+</p>
+<p>This query proves the server immediately established an outbound connection to the attacker's C2 IP on the suspicious DEST_PORT. The ACTION=ALLOWED and REASON=C2_CONTACT fields confirm the malware communication channel was active.</p>
+
+<h2>Volume of Data Exfiltrated</h2>
+<p>We can also use the sum function to calculate the sum of the bytes transferred, using the bytes_transferred field, as shown below:</p>
+<p>Search Query: sourcetype=firewall_logs src_ip="10.10.1.5" AND dest_ip="<REDACTED>" AND action="ALLOWED" | stats sum(bytes_transferred) by src_ip</p>
+<p>
+<img width="1704" height="374" alt="image" src="https://github.com/user-attachments/assets/5fa49121-65f7-4625-8f0e-40a42c542b5e" />
+</p>
+
+<h2>Conclusion</h2>
+<ul>
+<li>Identity found: The attacker was identified via the highest volume of malicious web traffic originating from the external IP.</li>
+<li>Intrusion vector: The attack followed a clear progression in the web logs (sourcetype=web_traffic).</li>
+<li>Reconnaissance: Probes were initiated via cURL/Wget, looking for configuration files (/.env) and testing path traversal vulnerabilities.</li>
+<li>Exploitation: The use of SQLmap user agents and specific payloads (SLEEP(5)) confirmed the successful exploitation phase.</li>
+<li>Payload delivery: The Action on Objective was established by the final successful execution of the command cmd=./bunnylock.bin via the webshell.</li>
+<li>C2 confirmation: The pivot to the firewall logs (sourcetype=firewall_logs) proved the post-exploitation activity. The internal, compromised server (SRC_IP: 10.10.1.5) established an outbound C2 connection to the attacker's IP.</li>
+</ul>
+
+<hr />
+<p>What is the attacker IP found attacking and compromising the web server?</p>
+<p>
+<img width="941" height="601" alt="image" src="https://github.com/user-attachments/assets/dbe2a6fb-c1cf-436c-ad37-f53faf4a5e90" />
+</p>
+Answer: 198.51.100.55 /sorted by client_ip
+REDACTED IP = 198.51.100.55
+<hr />
+<p>Which day was the peak traffic in the logs? (Format: YYYY-MM-DD)<p>
+<p>
+<img width="537" height="483" alt="image" src="https://github.com/user-attachments/assets/8f4a07a5-4f3e-454e-9394-d6c56189cb7d" />
+<p>
+<p>Answer: 2025-10-12</p>
+
+<hr />
+<p>What is the count of Havij user_agent events found in the logs?<p>
+<p>
+<img width="522" height="241" alt="image" src="https://github.com/user-attachments/assets/fb74a8dd-bc58-41e1-88bb-e6fe7b79629e" />
+<p>
+<p>Answer: 993</p>
+
+<hr />
+<p>How many path traversal attempts to access sensitive files on the server were observed?<p>
+<p>
+<img width="531" height="448" alt="image" src="https://github.com/user-attachments/assets/89a60fbc-f1fa-4ddc-9673-7e6b67ec50a5" />
+<p>
+<p>Answer: 658</p>
+
+<hr />
+<p>Examine the firewall logs. How many bytes were transferred to the C2 server IP from the compromised web server?<p>
+<p>
+<img width="942" height="299" alt="image" src="https://github.com/user-attachments/assets/df5728e5-dae4-4e58-955c-c243b301a1d2" />
+<p>
+<p>Answer: </p>
