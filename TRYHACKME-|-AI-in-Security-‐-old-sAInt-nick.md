@@ -17,6 +17,7 @@ Answer : THM{AI_MANIA}
 Execute the exploit provided by the red team agent against the vulnerable web application hosted at MACHINE_IP:5000. What flag is provided in the script's output after it?
 
 Remember, you will need to update the IP address placeholder in the script with the IP of your vulnerable machine (MACHINE_IP:5000)
+
 Answer : THM{SQLI_EXPLOIT}
 </body>
 </html>
