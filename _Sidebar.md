@@ -40,6 +40,7 @@
 
 ## 🧩 TryHackMe Hands-On Labs
 - [Breaking RSA](https://github.com/AstralOfficially/brainbin/wiki/BREAKING-RSA)
+- [Humans as Attack Vectors -  SOC analyst](https://github.com/AstralOfficially/brainbin/wiki/Humans-Attack-Vectors-Lab)
 - Network Scanning Labs
 - Packet Capture Labs
 - Log Analysis Labs
