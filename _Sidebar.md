@@ -28,7 +28,7 @@
 - [Cisco Computer Hardware Basic](https://www.credly.com/badges/a240d205-6533-4edd-a61c-256c55718328/linked_in_profile)
 - [Technical Support Fundamentals](https://www.coursera.org/account/accomplishments/certificate/D4EZ3CZLHL6E)
 
-## 🧠 Certificate of Completions / Badges
+## 🥇 Certificate of Completions / Badges
 - [THM Badges](https://github.com/AstralOfficially/brainbin/wiki/THM-Badges)
 - [THM Advent of Cyber 2025 (24 Cyber Security Challenge)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-MZAECPPGRT.pdf)
 
