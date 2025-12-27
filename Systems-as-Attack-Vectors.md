@@ -68,5 +68,7 @@ Penetration Testing: Hire ethical "hackers" who simulate an attack and report on
 Vulnerability Scans: Periodically run tools that can detect default passwords or outdated software
 Configuration Audits: Manually review the systems to match best practices like [CIS benchmarks](https://www.cisecurity.org/cis-benchmarks)
 
-Can a system patch or software update fix the misconfigurations (Yea/Nay)? - NAY
-Which activity involves an authorized cyber attack to detect the misconfigurations? - Penetration Testing: 
+* Can a system patch or software update fix the misconfigurations (Yea/Nay)? - NAY <br />
+* Which activity involves an authorized cyber attack to detect the misconfigurations? - Penetration Testing
+
+[Lab Practice](https://github.com/AstralOfficially/brainbin/wiki/Systems-as-Attack-Vectors-Lab)
