@@ -51,3 +51,27 @@ Start with the oldest alerts and end with the newest ones. The idea is that if b
 `<img width="1605" height="697" alt="image" src="https://github.com/user-attachments/assets/333ff106-29dd-4f25-a845-4a8c8a1f09b8" />`
 
 `The name of your selected alert will be the answer to the question. -Potential Data Exfiltration`
+
+Alert Triage
+Finally, you are ready to review the chosen alert! The process is quite operationally heavy, but you will soon see why every step is important. Also, note that the alert review by SOC analysts can also be called alert triage, alert handling, alert processing, alert investigation, or alert analysis. During this module, we will stick to the Alert Triage option.
+
+<img width="1115" height="416" alt="image" src="https://github.com/user-attachments/assets/3a86f45f-3262-451a-8fbc-7a66e47593db" />
+
+Initial Actions
+The initial steps are designed to ensure that you take ownership of the assigned alert and avoid interfering with alerts being handled by other analysts, and confirm that you are fully prepared to proceed with the detailed investigation. You achieve it by first assigning the alert to yourself, moving it to In Progress, and then familiarising yourself with the alert details like its name, description, and key indicators.
+
+Investigation
+This is the most complex step, requiring you to apply your technical knowledge and experience to understand the activity and properly analyse its legitimacy in SIEM or EDR logs. To support L1 analysts with this step, some teams develop Workbooks (also known as playbooks or runbooks) - instructions on how to investigate the specific category of alerts. If workbooks are not available, below are some key recommendations:
+
+1. Understand who is under threat, like the affected user, hostname, cloud, network, or website
+2. Note the action described in the alert, like whether it was a suspicious login, malware, or phishing
+3. Review surrounding events, looking for suspicious actions shortly after or before the alert
+4. Use threat intelligence platforms or other available resources to verify your thoughts
+
+Final Actions
+Your decisions here determine whether you found or missed the potential cyberattack. Some actions like Escalation or Commenting will be explained in the following rooms, so don't worry if they sound complex right now. First, decide if the alert you investigated is malicious (True Positive) or not (False Positive). Then, prepare your detailed comment explaining your analysis steps and verdict reasoning, return to the dashboard and move it to the Closed status.
+
+SOC Dashboard Notes
+
+If you didn't receive a flag after your triage, it means that the values you set are wrong.
+You can reset the SOC dashboard by clicking Restart on the top right in the TryHackMe SIEM.
