@@ -79,7 +79,7 @@ Learning Objectives
 SOC Dashboard
 You were granted access to the SOC dashboard in the TryHackMe SIEM, and you will need it to complete most of the tasks. Open the attached website in a separate window, familiarise yourself with it, and move on to the next task!
 
-## SOC L1 Alert Reporting
+## [SOC L1 Alert Reporting](https://github.com/AstralOfficially/brainbin/wiki/SOC-L1-Alert-Reporting)
 Learning Objectives
 * Understand the need for SOC alert reporting and escalation
 * Learn how to write alert comments or case reports properly
