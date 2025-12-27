@@ -34,7 +34,17 @@ Imagine yourself as an L2 analyst, a DFIR team member, or an IT professional who
 * Why: The most important W, the reasoning for your final verdict
 
 <img width="1800" height="811" alt="image" src="https://github.com/user-attachments/assets/910d9f05-198a-44c2-89f4-a7b2a92f6dda" />
-
+<hr />
 ## According to the [SOC dashboard](https://static-labs.tryhackme.cloud/apps/socl1-alertreporting/), which user email leaked the sensitive document?
 <img width="1819" height="472" alt="image" src="https://github.com/user-attachments/assets/a3f83036-e724-46eb-a8a9-1624c5237dbf" />
 `Answer: m.boslan@tryhackme.thm`
+
+## Looking at the new alerts, who is the "sender" of the suspicious, likely phishing email?
+<img width="1861" height="364" alt="image" src="https://github.com/user-attachments/assets/c99138a9-541f-4782-9a14-f27fe6711b74" />
+`Answer:support@microsoft.com`
+
+## Open the phishing alert, read its details, and try to understand the activity.<br />
+## Using the Five Ws template, what flag did you receive after writing a good report?
+<img width="1831" height="482" alt="image" src="https://github.com/user-attachments/assets/ea5bf6f6-c7e3-47cd-b597-d50b374e0b99" />
+
+`Answer:THM{nice_attempt_faking_microsoft_support}`
