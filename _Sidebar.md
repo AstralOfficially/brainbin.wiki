@@ -29,7 +29,7 @@
 - [Technical Support Fundamentals](https://www.coursera.org/account/accomplishments/certificate/D4EZ3CZLHL6E)
 
 ## 🧠 Certificate of Completions
-- [Advent of Cyber 2025 (24 Cyber Security Challenge)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-MZAECPPGRT.pdf)
+- [THM Advent of Cyber 2025 (24 Cyber Security Challenge)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-MZAECPPGRT.pdf)
 
 ## 🛠 Tools & Cheat Sheets
 - [PowerShell Commands](https://github.com/AstralOfficially/brainbin/wiki/POWERSHELL-COMMANDS-CHEAT-SHEET)
