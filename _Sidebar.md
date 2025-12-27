@@ -29,7 +29,7 @@
 - [Technical Support Fundamentals](https://www.coursera.org/account/accomplishments/certificate/D4EZ3CZLHL6E)
 
 ## 🧠 Certificate of Completions / Badges
-- [THM Badges] (https://github.com/AstralOfficially/brainbin/wiki/THM-Badges)
+- [THM Badges](https://github.com/AstralOfficially/brainbin/wiki/THM-Badges)
 - [THM Advent of Cyber 2025 (24 Cyber Security Challenge)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-MZAECPPGRT.pdf)
 
 ## 🛠 Tools & Cheat Sheets
