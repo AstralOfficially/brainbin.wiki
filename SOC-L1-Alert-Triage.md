@@ -68,10 +68,4 @@ This is the most complex step, requiring you to apply your technical knowledge a
 3. Review surrounding events, looking for suspicious actions shortly after or before the alert
 4. Use threat intelligence platforms or other available resources to verify your thoughts
 
-Final Actions
-Your decisions here determine whether you found or missed the potential cyberattack. Some actions like Escalation or Commenting will be explained in the following rooms, so don't worry if they sound complex right now. First, decide if the alert you investigated is malicious (True Positive) or not (False Positive). Then, prepare your detailed comment explaining your analysis steps and verdict reasoning, return to the dashboard and move it to the Closed status.
-
-SOC Dashboard Notes
-
-If you didn't receive a flag after your triage, it means that the values you set are wrong.
-You can reset the SOC dashboard by clicking Restart on the top right in the TryHackMe SIEM.
+[Lab Link](https://github.com/AstralOfficially/brainbin/wiki/SOC-L1-Alert-Triage-Lab)
