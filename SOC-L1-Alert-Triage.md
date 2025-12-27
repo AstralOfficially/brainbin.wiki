@@ -18,8 +18,20 @@ SOC L1 analysts are the first line of defence, and they are the ones who work wi
 * SOC engineers:  Ensure the alerts contain enough information required for efficient alert triage
 * SOC manager:  Track speed and quality of alert triage to ensure that real attacks won't be missed
 
-What is the number of alerts you see in the SOC dashboard? - 5
-<img width="1526" height="668" alt="image" src="https://github.com/user-attachments/assets/34bfdb2b-a9c1-406a-b691-b51e77d5dd54" />
+`What is the number of alerts you see in the SOC dashboard? - 5` <br />
+`<img width="1526" height="668" alt="image" src="https://github.com/user-attachments/assets/34bfdb2b-a9c1-406a-b691-b51e77d5dd54" />`
 
-What is the name of the most recent alert you see? -Double-Extension File Creation
-<img width="1514" height="178" alt="image" src="https://github.com/user-attachments/assets/9ac24e2b-6c1d-4f2d-b7b2-010401ac759e" />
+`What is the name of the most recent alert you see? -Double-Extension File Creation` <br />
+`<img width="1514" height="178" alt="image" src="https://github.com/user-attachments/assets/9ac24e2b-6c1d-4f2d-b7b2-010401ac759e" />`
+
+Alert Properties
+<img width="1135" height="381" alt="image" src="https://github.com/user-attachments/assets/3b5c8fba-9bb7-42a4-87ea-33109000231d" />
+
+Question:
+<img width="1544" height="659" alt="image" src="https://github.com/user-attachments/assets/80d81df4-b876-4d06-b1ea-7836f0560455" />
+[Link](https://static-labs.tryhackme.cloud/apps/socl1-alerttriage/)
+
+`What was the verdict for the "Unusual VPN Login Location" alert? - False Positive` <br />
+`What user was mentioned in the "Unusual VPN Login Location" alert? M.Clark `
+
+Alert Prioritisation
