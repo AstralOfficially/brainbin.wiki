@@ -19,7 +19,7 @@
 - [Linux Packet Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-PACKET-ANALYSIS-BASICS)
 - [Linux Log Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-LOG-ANALYSIS-CHEAT-SHEET)
 
-## 🧠 Certifications
+## 🧠 Certifications / Completions
 - [Pre Security Certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-XJL0PWJYXH.pdf)
 - [AWS Certified Cloud Practitioner](https://www.credly.com/badges/f48a901a-b0b2-4741-8d8e-ee5f0a2c5fa3/linked_in_profile)
 - [AWS Business Essentials -Certificate of Completion](https://mycourse.app/Jrm12UCxgJVF8uf23)
@@ -27,6 +27,9 @@
 - [System Administration and IT Infrastructure Services](https://www.coursera.org/account/accomplishments/verify/LXPUIM8TM3PC)
 - [Cisco Computer Hardware Basic](https://www.credly.com/badges/a240d205-6533-4edd-a61c-256c55718328/linked_in_profile)
 - [Technical Support Fundamentals](https://www.coursera.org/account/accomplishments/certificate/D4EZ3CZLHL6E)
+
+## 🧠 Certificate of Completions
+- [Advent of Cyber 2025 (24 Cyber Security Challenge)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-MZAECPPGRT.pdf)
 
 ## 🛠 Tools & Cheat Sheets
 - [PowerShell Commands](https://github.com/AstralOfficially/brainbin/wiki/POWERSHELL-COMMANDS-CHEAT-SHEET)
@@ -59,7 +62,7 @@
 - Secure Network Design
 - Application Security Basics
 
-## 🧪 Sandbox / Labs
+## 🧪 Sandbox / Others / Misc
 - [TRYHACKME | Advent of Cyber Prep Track 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Advent-of-Cyber-Prep-Track-2025)
 - [TRYHACKME | Linux CLI ‐ Shells Bells 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Linux-CLI-%E2%80%90-Shells-Bells-2025)
 - [TRYHACKME | Phishing - Merry-Clickmas 2025](https://github.com/AstralOfficially/brainbin/wiki/TRYHACKME-%7C-Phishing-%E2%80%90-Merry-Clickmas-2025)
