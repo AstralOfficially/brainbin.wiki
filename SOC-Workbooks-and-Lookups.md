@@ -65,6 +65,7 @@ Which SOC role would use workbooks the most (e.g. SOC Manager)?
 What is the process of gathering user, host, or IP context using TI and lookups?
 <br / >Answer: Enrichment
 
+Looking at the workbook example, what platform is used as an identity inventory source?
 <br / >Answer: BambooHR
 
 <!--EndFragment --></BODY></HTML>
