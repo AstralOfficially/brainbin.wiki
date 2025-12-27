@@ -48,7 +48,7 @@ Prerequisites
 * Complete the Junior Security Analyst
 
 
-## [Systems as Attack Vectors] (https://github.com/AstralOfficially/brainbin/wiki/Systems-as-Attack-Vectors)
+## [Systems as Attack Vectors](https://github.com/AstralOfficially/brainbin/wiki/Systems-as-Attack-Vectors)
 
 Continue exploring the SOC role in protecting the digital world, now focusing on systems as attack vectors. In this room, you will learn what the systems are, why and how threat groups target them, and what you can do as a SOC analyst to keep your company secure.
 
@@ -80,5 +80,17 @@ SOC Dashboard
 You were granted access to the SOC dashboard in the TryHackMe SIEM, and you will need it to complete most of the tasks. Open the attached website in a separate window, familiarise yourself with it, and move on to the next task!
 
 ## SOC L1 Alert Reporting
+Learning Objectives
+* Understand the need for SOC alert reporting and escalation
+* Learn how to write alert comments or case reports properly
+* Explore escalation methods and communication best practices
+* Apply the knowledge to triage alerts in a simulated environment
+* Feel more confident in SOC Simulator and during SAL1 certification
+
+Prerequisites
+* Complete the preceding SOC L1 Alert Triage
+* Have a basic understanding of common attacks
+* Know the responsibilities of SOC L1 analysts
+
 ## SOC Workbooks and Lookups
 ## SOC Metrics and Objectives
