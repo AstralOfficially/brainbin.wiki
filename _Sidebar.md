@@ -4,7 +4,7 @@
 - Home
 - About BrainBin
 - How to Use This Wiki
-- Cybersecurity Learning Roadmap
+- [Cybersecurity Learning Roadmap](https://github.com/AstralOfficially/brainbin/wiki/Cybersecurity-Learning-Roadmap)
 
 ## 🔐 Security Foundations and Basics
 - Security Concepts
@@ -19,7 +19,7 @@
 - [Linux Packet Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-PACKET-ANALYSIS-BASICS)
 - [Linux Log Analysis Basics](https://github.com/AstralOfficially/brainbin/wiki/LINUX-LOG-ANALYSIS-CHEAT-SHEET)
 
-## 🧠 Certifications / Completions
+## 🧠 Certifications
 - [Pre Security Certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-XJL0PWJYXH.pdf)
 - [AWS Certified Cloud Practitioner](https://www.credly.com/badges/f48a901a-b0b2-4741-8d8e-ee5f0a2c5fa3/linked_in_profile)
 - [AWS Business Essentials -Certificate of Completion](https://mycourse.app/Jrm12UCxgJVF8uf23)
