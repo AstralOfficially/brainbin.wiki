@@ -35,3 +35,19 @@ Question:
 `What user was mentioned in the "Unusual VPN Login Location" alert? M.Clark `
 
 Alert Prioritisation
+Picking the Right Alert
+Every SOC team decides on its own prioritisation rules and usually automates them by setting the appropriate alert sorting logic in SIEM or EDR. Below, you may see the generic, simplest, and most commonly used approach:
+
+1. Filter the alerts
+Make sure you don't take the alert that other analysts have already reviewed, or that is already being investigated by one of your teammates. You should only take new, yet unseen and unresolved alerts.
+2. Sort by severity
+Start with critical alerts, then high, medium, and finally low. This is because detection engineers design rules so that critical alerts are much more 1. likely to be real, major threats and cause much more impact than medium or low ones.
+3. Sort by time
+Start with the oldest alerts and end with the newest ones. The idea is that if both alerts are about two breaches, the hacker from the older breach is likely already dumping your data, while the "newcomer" has just started the discovery.
+ <br />
+`Should you first prioritise medium over low severity alerts? (Yea/Nay) -Yea` <br />
+`Should you first take the newest alerts and then the older ones? (Yea/Nay) -Nay` <br />
+`Assign yourself to the first-priority alert and change its status to In Progress.` <br />
+`<img width="1605" height="697" alt="image" src="https://github.com/user-attachments/assets/333ff106-29dd-4f25-a845-4a8c8a1f09b8" />`
+
+`The name of your selected alert will be the answer to the question. -Potential Data Exfiltration`
