@@ -28,17 +28,43 @@ Endpoint Workbook | EDR alerts, process trees, lateral movement patterns
 <li>A phishing alert cross-references a lookup of <strong>VIP users</strong> → escalates automatically.</li>
 </ul>
 <hr />
-<h1>🧠 How Workbooks + Lookups Work Together</h1>
-<p>This is where the magic happens.</p>
-<ul>
-<li>Workbooks <strong>visualize</strong></li>
-<li>Lookups <strong>enrich</strong></li>
-</ul>
-<p>Example:<br />
-A workbook shows a spike in <code>Get-ADUser</code> commands.<br />
-A lookup identifies the host as <strong>critical</strong> and the user as <strong>non-admin</strong>.<br />
-→ The workbook highlights it as <strong>high-risk</strong>.</p>
-<p>This is exactly the kind of correlation you used in your earlier escalations.</p>
+Identity Inventory
+<img width="1141" height="793" alt="image" src="https://github.com/user-attachments/assets/8e3f6ba6-7706-4665-aa99-cc736917632f" />
+
+Asset Inventory
+<img width="1148" height="760" alt="image" src="https://github.com/user-attachments/assets/60b34f67-db8b-42c2-80c8-8662d0478e1b" />
+
+Network Diagrams
+<img width="1125" height="679" alt="image" src="https://github.com/user-attachments/assets/3d65b4cf-b06c-4c01-a516-6fe8c20edcdb" />
 <hr />
+According to the network diagram, which service is exposed on the TCP/10443 port?
+<br / >Answer: VPN
+Now, which subnet would the server behind 172.16.15.99 IP belong to?
+<br / >Answer: Database Subnet
+Finally, does the scenario look like a True Positive (TP) or False Positive (FP)?
+<br / >Answer: TP
+
+## Workbooks Theory
+With asset inventory and network diagrams, you can get enough context about the user, host, or IP address. Next, your task is to make a verdict on whether the activity you see is safe or not. For some alerts, the analysis is simple, but some may require dozens of essential steps that must be followed to avoid missing vital details and confusing attack evidence. So, how can you ensure all the analysis steps are always followed?
+
+SOC Workbooks
+SOC workbook, also called playbook, runbook, or workflow, is a structured document that defines the steps required to investigate and remediate specific threats efficiently and consistently. Since L1 analysts are considered junior specialists and are not expected to triage every possible attack scenario perfectly, senior analysts often prepare workbooks to support their less experienced teammates. L1 analysts are recommended and sometimes even required to triage the alerts precisely according to workbooks to avoid mistakes and streamline the analysis.
+
+Workbook Example
+<img width="1068" height="603" alt="image" src="https://github.com/user-attachments/assets/71eb9392-11db-43e0-9809-f0d2e881402f" />
+
+The diagram above is a typical example of an investigation workbook aimed to help L1 analysts triage alerts about atypical email, web, or corporate VPN login. Most workbook diagrams are supplemented with a detailed textual guide and links to the mentioned resources. Also, note how the workbook is divided into three logical groups. By following the steps in the correct order, you can guarantee high-quality alert triage and eliminate cases where the verdict is made without enough evidence:
+
+1. Enrichment: Use Threat Intelligence and identity inventory to get information about the affected user
+2. Investigation: Using the gathered data and SIEM logs, make your verdict if the login is expected
+3. Escalation: Escalate the alert to L2 or communicate the login with the user if necessary
+<hr />
+Which SOC role would use workbooks the most (e.g. SOC Manager)?
+<br / >Answer: SOC L1 Analyst
+
+What is the process of gathering user, host, or IP context using TI and lookups?
+<br / >Answer: Enrichment
+
+<br / >Answer: BambooHR
 
 <!--EndFragment --></BODY></HTML>
