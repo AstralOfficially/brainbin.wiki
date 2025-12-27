@@ -4,7 +4,7 @@
 - Home
 - About BrainBin
 - How to Use This Wiki
-- [Cybersecurity Learning Roadmap](https://github.com/AstralOfficially/brainbin/wiki/Cybersecurity-Learning-Roadmap)
+- [Cybersecurity Learning Roadmap](https://github.com/AstralOfficially/brainbin/wiki/SOC-1-%E2%80%90-Cybersecurity-Learning-Roadmap)
 
 ## 🔐 Security Foundations and Basics
 - Security Concepts
