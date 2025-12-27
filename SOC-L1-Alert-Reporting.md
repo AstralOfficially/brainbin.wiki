@@ -48,3 +48,41 @@ Imagine yourself as an L2 analyst, a DFIR team member, or an IT professional who
 <img width="1831" height="482" alt="image" src="https://github.com/user-attachments/assets/ea5bf6f6-c7e3-47cd-b597-d50b374e0b99" />
 
 `Answer:THM{nice_attempt_faking_microsoft_support}`
+
+## Escalation Guide
+After you have made a verdict and written your alert report, you must choose whether to escalate the alert to L2. Again, the answer may differ from team to team, but the following recommendations would generally fit most SOC teams. You should escalate the alerts if:
+
+1. The alert is an indicator of a major cyberattack requiring deeper investigation or DFIR
+1. Remediation actions like malware removal, host isolation, or password reset are required
+1. Communication with customers, partners, management, or law enforcement agencies is required
+1. You just do not fully understand the alert and need some help from more senior analysts
+
+Escalation Steps
+* To escalate the alert, in most cases, all you have to do is to reassign the alert to the L2 on shift and ping them in corporate chat or in person. In some teams though, you may be required to create a formal written escalation request with dozens of required fields.
+
+<img width="1108" height="343" alt="image" src="https://github.com/user-attachments/assets/4142a5fa-9a8d-4f06-826a-ce70b2cd25af" />
+
+<br />No matter what the agreements are, L2 will eventually receive the ticket from you, read your report, and contact you in case of any questions. Once everything is clear, the L2 analyst will typically research the alert details further, validate if the alert is indeed a True Positive, communicate with other departments if needed, and, for major incidents, start a formal Incident Response process.
+
+Requesting L2 Support
+* It is generally fine for L1 to request senior support if something is unclear. Especially in your first months, it's always better to discuss the alert and clarify SOC procedures than to blindly close the alert you don't understand yourself. The procedures for requesting support may differ, but the flow generally looks like this:
+
+<img width="1152" height="290" alt="image" src="https://github.com/user-attachments/assets/e09cc8a7-f81e-4842-9a1c-6fa04a476d99" />
+
+<br />SOC Dashboard Escalation
+* Write an alert report and provide your verdict; move the alert to In Progress status
+Assign the alert to your L2 on shift. L2 will receive a notification and start from your report
+
+Who is your current L2 in the [SOC dashboard](https://static-labs.tryhackme.cloud/apps/socl1-alertreporting/) that you can assign (escalate) the alerts to? - E.Fleming
+<img width="682" height="498" alt="image" src="https://github.com/user-attachments/assets/6707f7a3-703c-4234-a2e9-24758b3371e8" />
+
+What flag did you receive after correctly escalating the alert from the previous task to L2?
+Note: If you correctly escalated the alert earlier, just edit the alert and click "Save" again
+
+`Answer : THM{good_job_escalating_your_first_alert}`
+
+Now, investigate the second new alert in the queue and provide a detailed alert comment.
+Then, decide if you need to escalate this alert and move on according to the process.
+After you finish your triage, you should receive a flag, which is your answer!
+
+`Answer : THM{looks_like_webshell_via_old_exchange}`
