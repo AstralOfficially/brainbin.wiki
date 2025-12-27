@@ -1,4 +1,4 @@
-## 1. SOC Role in Blue Team
+## 1. [SOC Role in Blue Team](https://github.com/AstralOfficially/brainbin/wiki/SOC-Role-in-Blue-Team)
 
 Learning Objectives
 * Understand the concept and purpose of the Blue Team
