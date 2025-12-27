@@ -3,12 +3,12 @@ Your decisions here determine whether you found or missed the potential cyberatt
 
 Which flag did you receive after you correctly triaged the first-priority alert?
 <br />THM{looks_like_lots_of_zoom_meetings}
-<img width="1489" height="435" alt="image" src="https://github.com/user-attachments/assets/0fd49e22-b3a3-4b5c-93ae-8514f635c0a2" />
+<img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/0fd49e22-b3a3-4b5c-93ae-8514f635c0a2" />
 
 Which flag did you receive after you correctly triaged the second-priority alert?
 <br />THM{how_could_this_user_fall_for_it?}
-<img width="1510" height="626" alt="image" src="https://github.com/user-attachments/assets/f4bdf5c3-6cb1-4f80-88cb-f305a964efd9" />
+<img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/f4bdf5c3-6cb1-4f80-88cb-f305a964efd9" />
 
 Which flag did you receive after you correctly triaged the third-priority alert?
 <br />THM{should_we_allow_github_for_devs?}
-<img width="1473" height="347" alt="image" src="https://github.com/user-attachments/assets/b234c124-c14c-4046-adf0-04f0547416b6" />
+<img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/b234c124-c14c-4046-adf0-04f0547416b6" />
