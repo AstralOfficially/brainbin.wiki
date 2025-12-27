@@ -60,3 +60,25 @@ Learning Objectives
 Prerequisites
 * Complete the Junior Security Analyst
 * Complete the Humans as Attack Vectors
+
+# SOC Team Internals
+## SOC L1 Alert Triage
+An alert is a core concept for any SOC team, and knowing how to handle it properly ultimately decides whether a security breach is detected and prevented, or missed and devastating. This is an entry level but essential room for SOC L1 analysts to understand the concept and lifecycle of alerts, from event generation to correct resolution.
+
+Learning Objectives
+* Familiarise with the concept of SOC alert
+* Explore alert fields, statuses, and classification
+* Learn how to perform alert triage as an L1 analyst
+* Practice with real alerts and SOC workflows
+* Prepare for SOC Simulator and SAL1 certification
+
+ Prerequisites
+* Understand common attacks on networks, Windows, and Linux
+* Know SOC roles and duties, especially of L1 analysts
+
+SOC Dashboard
+You were granted access to the SOC dashboard in the TryHackMe SIEM, and you will need it to complete most of the tasks. Open the attached website in a separate window, familiarise yourself with it, and move on to the next task!
+
+## SOC L1 Alert Reporting
+## SOC Workbooks and Lookups
+## SOC Metrics and Objectives
