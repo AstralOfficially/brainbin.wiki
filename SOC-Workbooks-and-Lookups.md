@@ -69,4 +69,5 @@ The diagram above is a typical example of an investigation workbook aimed to hel
 `Looking at the workbook example, what platform is used as an identity inventory source?<br />`
 `Answer: BambooHR`
 
+[Link Lab](https://github.com/AstralOfficially/brainbin/wiki/SOC-Workbook-Labs)
 <!--EndFragment --></BODY></HTML>
