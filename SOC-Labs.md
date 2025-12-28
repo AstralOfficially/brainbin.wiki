@@ -1,1 +1,5 @@
-SOC Labs
+- [Humans as Attack Vectors -  SOC analyst Labs](https://github.com/AstralOfficially/brainbin/wiki/Humans-Attack-Vectors-Lab)
+- [Systems as Attack Vectors -  SOC analyst Labs](https://github.com/AstralOfficially/brainbin/wiki/Systems-as-Attack-Vectors-Lab)
+- [SOC L1 Alert Triage Labs](https://github.com/AstralOfficially/brainbin/wiki/SOC-L1-Alert-Triage-Lab)
+- [SOC Workbook Labs](https://github.com/AstralOfficially/brainbin/wiki/SOC-Workbook-Labs)
+- [SOC Metrics Labs](https://github.com/AstralOfficially/brainbin/wiki/SOC-Metrics-Labs)
