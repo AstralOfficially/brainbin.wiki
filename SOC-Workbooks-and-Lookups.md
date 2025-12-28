@@ -59,13 +59,14 @@ The diagram above is a typical example of an investigation workbook aimed to hel
 2. Investigation: Using the gathered data and SIEM logs, make your verdict if the login is expected
 3. Escalation: Escalate the alert to L2 or communicate the login with the user if necessary
 <hr />
-<blockqoute>Which SOC role would use workbooks the most (e.g. SOC Manager)?<br / >
-Answer: SOC L1 Analyst</blockqoute>
 
-<blockqoute>What is the process of gathering user, host, or IP context using TI and lookups?<br / >
-Answer: Enrichment</blockqoute>
+`Which SOC role would use workbooks the most (e.g. SOC Manager)?<br />`
+`Answer: SOC L1 Analyst`
 
-<blockqoute>Looking at the workbook example, what platform is used as an identity inventory source?<br / >
-Answer: BambooHR</blockqoute>
+`What is the process of gathering user, host, or IP context using TI and lookups?<br />`
+`Answer: Enrichment`
+
+`Looking at the workbook example, what platform is used as an identity inventory source?<br />`
+`Answer: BambooHR`
 
 <!--EndFragment --></BODY></HTML>
