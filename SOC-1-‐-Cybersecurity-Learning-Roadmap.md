@@ -108,3 +108,15 @@ Prerequisites
 * Preferably, be familiar with the concept of SOAR playbooks
 
 ## [SOC Metrics and Objectives](https://github.com/AstralOfficially/brainbin/wiki/SOC-Metrics-and-Objectives)
+As with any other department, the efficiency of the SOC team can be measured using different indicators and metrics. This room explores the most common evaluation approaches like MTTD and MTTR and describes both methods to improve the metrics and potential consequences of ignoring them.
+
+Learning Objectives
+* Discover the concepts of SLA, MTTD, MTTA, and MTTR
+* Understand the importance of the False Positive rate
+* Learn why and how to improve the metrics as an L1 analyst
+* Practice with managing SOC team performance metrics
+
+Prerequisites
+* Complete the preceding [SOC Workbooks and Lookups](https://tryhackme.com/room/socworkbookslookups) room
+* Understand key alert properties like severity or verdict
+* Know the difference between in-house and managed SOC
