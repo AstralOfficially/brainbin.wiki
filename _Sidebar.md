@@ -45,12 +45,8 @@
 - [Humans as Attack Vectors -  SOC analyst Labs](https://github.com/AstralOfficially/brainbin/wiki/Humans-Attack-Vectors-Lab)
 - [Systems as Attack Vectors -  SOC analyst Labs](https://github.com/AstralOfficially/brainbin/wiki/Systems-as-Attack-Vectors-Lab)
 - [SOC L1 Alert Triage Labs](https://github.com/AstralOfficially/brainbin/wiki/SOC-L1-Alert-Triage-Lab)
-- Network Scanning Labs
-- Packet Capture Labs
-- Log Analysis Labs
-- Threat Hunting Labs
-- Vulnerability Scanning Labs
-- Incident Response Labs
+- [SOC Workbook Labs](https://github.com/AstralOfficially/brainbin/wiki/SOC-Workbook-Labs)
+
 
 ## 🧬 Threats & Defense
 - Malware Types
