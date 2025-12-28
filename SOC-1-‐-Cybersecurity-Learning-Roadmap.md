@@ -107,4 +107,4 @@ Prerequisites
 * Understand the fundamental networking concepts
 * Preferably, be familiar with the concept of SOAR playbooks
 
-## SOC Metrics and Objectives
+## [SOC Metrics and Objectives](https://github.com/AstralOfficially/brainbin/wiki/SOC-Metrics-and-Objectives)
