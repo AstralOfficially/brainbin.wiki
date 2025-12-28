@@ -7,3 +7,11 @@ Let's practice building the workbooks! Open the attached site by pressing the Vi
 <img width="849" height="769" alt="image" src="https://github.com/user-attachments/assets/f950393a-4c7b-4d25-b9e1-e4bdd0bd327d" />
 
 <br />Answer: THM{the_most_common_soc_workbook}
+<hr />
+What flag did you receive after completing the second workbook?
+<img width="849" height="724" alt="image" src="https://github.com/user-attachments/assets/3e38ba85-3eca-4cca-9fcf-115484ba384b" />
+<br />Answer: THM{be_vigilant_with_powershell}
+
+What flag did you receive after completing the third workbook?
+<img width="875" height="824" alt="image" src="https://github.com/user-attachments/assets/295cfabf-14da-436b-b16c-e0a085f1f4cc" />
+<br />Answer: THM{asset_inventory_is_essential}
