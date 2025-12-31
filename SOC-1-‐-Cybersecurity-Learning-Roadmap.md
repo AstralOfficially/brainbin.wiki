@@ -120,3 +120,23 @@ Prerequisites
 * Complete the preceding [SOC Workbooks and Lookups](https://tryhackme.com/room/socworkbookslookups) room
 * Understand key alert properties like severity or verdict
 * Know the difference between in-house and managed SOC
+
+Core SOC Solutions
+* Understanding security solutions is key for SOC analysts. This module covers SIEM, EDR and SOAR, the core security solutions used in a SOC.
+
+[Introduction to EDR](https://github.com/AstralOfficially/brainbin/wiki/Introduction-to-EDR)
+* Learn the fundamentals of EDR and explore its features and working.
+
+Endpoint Detection and Response (EDR) is a security solution designed to monitor, detect, and respond to advanced threats at the endpoint level. As a SOC analyst, it is essential for you to understand how the EDR works since it is a widely adopted solution in organizations to protect their endpoints. In this room, we will see how an EDR differs from a traditional antivirus and what data it collects from the endpoints. We will also discuss the detection and response capabilities it provides.
+
+Learning Objectives
+* Understand the basics of EDR and how it works
+* Differentiate EDR from traditional Antivirus solutions
+* Examine the architecture of an EDR solution
+* Analyze the types of telemetry it collects from endpoints
+* Understand the detection and response capabilities of an EDR
+* Investigate a realistic alert in the EDR
+
+Room Prerequisites
+* Basic knowledge of different endpoints (Windows, Linux, Mac) and the common attacks on them
+* Awareness of the role of the SOC team
